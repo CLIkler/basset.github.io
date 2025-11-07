@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Veterinaria BASSET - Especialidad y Calidez 24 HRS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;0,900;1,400&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">    
+    <style>
+        /* AQUÍ DEBE IR TODO EL CÓDIGO CSS (Ver Sección 2)
+        */
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span class="contact-info"><i class="fas fa-clock"></i> Abierto 24 HRS | 7 Días</span>
+            <span class="contact-info"><i class="fas fa-phone-alt"></i> Urgencias: 55 1234 5678</span>
+        </div>
+    </div>
+
+    <header class="header sticky">
+        <div class="container header-content">
+            <div class="logo">  
+                <span class="logo-text">BASSET</span>
+                <span class="logo-tagline">Alta Especialidad</span>
+                <button class="menu-toggle" aria-label="Abrir menú"><i class="fa-solid fa-bars"></i></button>       
+            </div>
+            
+            <nav class="nav" id="main-nav">
+                <a href="#inicio" class="active">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#especialidad">Especialidad</a>
+                <a href="#equipo">Equipo Médico</a>
+                <a href="#contacto">Contacto</a>    
+                <a href="#" class="btn-primary nav-cta">Agenda Cita</a>     
+                <a href="/perfil" class="icono-usuario-link" title="Mi Cuenta">
+                    <i class="fas fa-user-circle"></i> 
+                </a> 
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="section hero-split">
+            <div class="container hero-container">
+                <div class="hero-text reveal animate-left">
+                    <p class="hero-tagline">Torre Veterinaria de Alta Especialidad en EDOMEX</p>
+                    <h1>Cuidado <strong>experto</strong>. Confianza <strong>24 HRS</strong> .</h1>
+                    <p>Somos la primera clínica con un enfoque de subespecialidades, dedicados a ofrecer el diagnóstico más preciso y los tratamientos más avanzados para sus mascotas.</p>
+                    <div class="hero-actions">
+                        <a href="#" class="btn-primary btn-cta">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Directo
+                        </a>
+                        <a href="#servicios" class="btn-secondary">
+                            Ver Especialidades
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image reveal animate-fade-in">
+                    <img src="Veterinario examinando a un perro con alta tecnología.webp" alt="Veterinario examinando a un perro con alta tecnología" class="img-cover img-rounded">
+                </div>
+            </div>
+        </section>
+        
+        <section class="section section-value-prop">
+            <div class="container row">
+                <div class="col-4 value-item reveal animate-fade-in delay-100">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Calidad Certificada</h3>
+                    <p>Miembros de la AMHV y certificaciones en protocolo de emergencia.</p>
+                </div>
+                <div class="col-4 value-item reveal animate-fade-in delay-200">
+                    <i class="fas fa-crosshairs"></i>
+                    <h3>Diagnóstico Preciso</h3>
+                    <p>Contamos con laboratorio y estudios de imagen de última generación.</p>
+                </div>
+                <div class="col-4 value-item reveal animate-fade-in delay-300">
+                    <i class="fas fa-heart"></i>
+                    <h3>Enfoque Humano</h3>
+                    <p>Trato empático y protocolo de comunicación constante con las familias.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="section section-light">
+            <div class="container">
+                <h2 class="text-center reveal">Nuestros Servicios de <strong>Especialidad</strong></h2>
+                <div class="row service-grid-v2">
+                    <div class="col-4 reveal animate-fade-in delay-100">
+                        <div class="card service-card-v2">
+                            <i class="fas fa-ambulance icon-accent-bg"></i>
+                            <h3>Urgencias 24 HRS</h3>
+                            <p>Atención crítica y hospitalización inmediata. Siempre listos.</p>
+                            <a href="#" class="read-more">Ver Protocolo &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="col-4 reveal animate-fade-in delay-200">
+                        <div class="card service-card-v2">
+                            <i class="fas fa-heartbeat icon-accent-bg"></i>
+                            <h3>Cardiología</h3>
+                            <p>Diagnóstico y tratamiento avanzado para enfermedades del corazón.</p>
+                            <a href="#" class="read-more">Conocer Más &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="col-4 reveal animate-fade-in delay-300">
+                        <div class="card service-card-v2">
+                            <i class="fas fa-cut icon-accent-bg"></i>
+                            <h3>Cirugía Avanzada</h3>
+                            <p>Tejidos blandos, ortopedia y neurocirugía. Máxima seguridad anestésica.</p>
+                            <a href="#" class="read-more">Conocer Más &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="col-4 reveal animate-fade-in delay-400">
+                        <div class="card service-card-v2">
+                            <i class="fas fa-cat icon-accent-bg"></i>
+                            <h3>Medicina Felina</h3>
+                            <p>Salas de espera y consultas específicas para nuestros pacientes felinos.</p>
+                            <a href="#" class="read-more">Conocer Más &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="col-4 reveal animate-fade-in delay-500">
+                        <div class="card service-card-v2">
+                            <i class="fas fa-flask icon-accent-bg"></i>
+                            <h3>Oncología</h3>
+                            <p>Detección temprana y tratamientos de quimioterapia personalizados.</p>
+                            <a href="#" class="read-more">Conocer Más &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="col-4 reveal animate-fade-in delay-600">
+                        <div class="card service-card-v2">
+                            <i class="fas fa-brain icon-accent-bg"></i>
+                            <h3>Neurología</h3>
+                            <p>Diagnóstico y manejo de convulsiones y enfermedades neurológicas.</p>
+                            <a href="#" class="read-more">Conocer Más &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipo" class="section">
+            <div class="container">
+                <h2 class="text-center reveal">Nuestro <strong>Médico Especializado</strong></h2>
+                <p class="text-center text-secondary reveal">Liderado por MVZ con cédula de especialidad y vocación por la medicina animal.</p>
+                
+                <div class="row team-grid-v2">
+                    <div class="col-3 reveal animate-fade-in delay-100">
+                        <div class="card team-card-v2">
+                            <div class="team-photo">
+                                <img src="placeholder_doc_bw1.jpg" alt="MVZ Mara Arroyo" class="img-cover">
+                            </div>
+                            <div class="card-body text-center">
+                                <h4>MVZ Esp. Mara Arroyo</h4>
+                                <p class="text-accent">Directora Médica | Cirugía</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 reveal animate-fade-in delay-200">
+                        <div class="card team-card-v2">
+                            <div class="team-photo">
+                                <img src="placeholder_doc_bw2.jpg" alt="MVZ Aline Lázaro" class="img-cover">
+                            </div>
+                            <div class="card-body text-center">
+                                <h4>MVZ Esp. Silvia Hurtado</h4>
+                                <p class="text-accent">Cardiología Veterinaria</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 reveal animate-fade-in delay-300">
+                        <div class="card team-card-v2">
+                            <div class="team-photo">
+                                <img src="placeholder_doc_bw3.jpg" alt="MVZ Silvia Hurtado" class="img-cover">
+                            </div>
+                            <div class="card-body text-center">
+                                <h4>MVZ Esp. Aline Lázaro</h4>
+                                <p class="text-accent">Dermatología</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 reveal animate-fade-in delay-400">
+                        <div class="team-cta-box text-center">
+                            <h3>Conoce a todos nuestros expertos</h3>
+                            <p>Más de 20 especialistas dedicados a la salud de tu mascota.</p>
+                            <a href="#" class="btn-primary">Ver el Equipo Completo <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section cta-final-creative">
+            <div class="container text-center reveal animate-fade-in">
+                <h2>¿Listo para darle la mejor atención a tu mascota?</h2>
+                <p>Agenda tu cita de especialidad o llámanos directamente para emergencias 24 HRS.</p>
+                <a href="#" class="btn-cta btn-primary btn-cta-xl">
+                    <i class="fas fa-calendar-alt"></i> AGENDA UNA CITA
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer footer-dark">
+        <div class="container row">
+            <div class="col-4 footer-col">
+                <span class="logo-text">BASSET</span>
+                <p>Tu Torre Veterinaria de confianza. Siempre cerca, siempre expertos.</p>
+            </div>
+            <div class="col-4 footer-col">
+                <h4>Especialidades</h4>
+                <ul>
+                    <li><a href="#">Cardiología</a></li>
+                    <li><a href="#">Oncología</a></li>
+                    <li><a href="#">Neurología</a></li>
+                    <li><a href="#">Medicina Interna</a></li>
+                </ul>
+            </div>
+            <div class="col-4 footer-col">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-phone-alt"></i> 55 2583 6326 (Urgencias)</p>
+                <p><i class="fas fa-envelope"></i> atencion@basset.mx</p>
+                <p><i class="fas fa-map-marker-alt"></i> C. de Ejemplo #123, Col. Veterinaria</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © 2025 Clínica Veterinaria Basset. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
